@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --app-red: #e21b23;
+  --app-red-dark: #c20f18;
+  --app-dark: #1a1a22;
+}
+
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+
+body {
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
+
+/* small visual helpers used by Hero */
+/* .hero-curve {
+} */
+
+
+/* optional: utility to slightly darken the CTA button */
+.btn-cta {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.35));
+}
+
+
+/* ensure images are crisp and don't drag layout on mobile */
+img.block {
+  display: block;
+}
